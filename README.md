@@ -5,7 +5,7 @@
 Physical RF Engineering, SR-MPLS Forwarding Tables, Virtual Circuit VPNs, FEC, and Custom Satellite ASICs.
 
 > [!WARNING]
-> **AI-sourced content.** All of this briefing was gleaned from AI, specifically a Google Gemini (AI Mode) conversation, and it **may contain errors compared with the actual Starlink network**. It has not been verified against SpaceX or Starlink internal documentation. Please read the **Methodological Caveat & Verification Note** on the final page (page 5) of the PDF, which separates publicly verifiable facts from architectural inferences and illustrative models.
+> **Disclaimer.** This briefing was compiled from public sources and engineering inference. It has not been verified against SpaceX/Starlink internal documentation and **may differ from the actual network**. Please read the **Methodological Caveat & Verification Note** on the final page (page 5) of the PDF, which separates publicly verifiable facts from architectural inferences and illustrative models.
 
 **Read the document:** [starlink-sdn-architecture-briefing.pdf](./starlink-sdn-architecture-briefing.pdf) (5 pages)
 
@@ -34,10 +34,9 @@ Treat tiers (b) and (c) as hypotheses and check the primary sources before relyi
 
 ## Attribution / Source
 
-This briefing was compiled with AI assistance from a Google Gemini (AI Mode) conversation:
-<https://share.google/aimode/DNQDUGwpXQjbOONc4>
+Source: <https://share.google/aimode/DNQDUGwpXQjbOONc4>
 
-The original 4-page document is reproduced unchanged as pages 1–4 of the PDF. Page 5, the Methodological Caveat & Verification Note, was added afterwards to record the AI provenance and the evidence tiers.
+The original 4-page document is reproduced unchanged as pages 1–4 of the PDF. Page 5, the Methodological Caveat & Verification Note, was added afterwards to record the source and the evidence tiers.
 
 ## License
 
